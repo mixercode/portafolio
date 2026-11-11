@@ -131,4 +131,11 @@ export const CERTIFICATES_DATA = [
     previewUrl:
       "/thumbnails/certificates/Certificado-Jose-Miguel-Flores-Flores-jep7mupk.png",
   },
+  {
+    id: 22,
+    title: "Curso de inicición a la IA",
+    url: "/certificados/Certificado-Jose-Miguel-Flores-Flores-c735a61fa6.pdf",
+    previewUrl:
+      "/thumbnails/certificates/Certificado-Jose-Miguel-Flores-Flores-c735a61fa6.png",
+  },
 ];
