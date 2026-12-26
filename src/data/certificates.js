@@ -138,4 +138,10 @@ export const CERTIFICATES_DATA = [
     previewUrl:
       "/thumbnails/certificates/Certificado-Jose-Miguel-Flores-Flores-c735a61fa6.png",
   },
+  {
+    id:23,
+    title: "Fundamentosde AWS: Cloud, Serverless y Operación",
+    url: "/certificados/certificado_fundamentos_aws_cloud_serverless_operacion.pdf",
+    previewUrl: "/thumbnails/certificado_fundamentos_aws_cloud_serverless_operacion.png"
+  }
 ];
