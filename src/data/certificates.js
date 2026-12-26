@@ -142,6 +142,6 @@ export const CERTIFICATES_DATA = [
     id:23,
     title: "Fundamentosde AWS: Cloud, Serverless y Operación",
     url: "/certificados/certificado_fundamentos_aws_cloud_serverless_operacion.pdf",
-    previewUrl: "/thumbnails/certificado_fundamentos_aws_cloud_serverless_operacion.png"
+    previewUrl: "/thumbnails/certificates/certificado_fundamentos_aws_cloud_serverless_operacion.png"
   }
 ];
